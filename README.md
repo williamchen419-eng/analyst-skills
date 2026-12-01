@@ -8,6 +8,18 @@ Three small, self-contained [Claude Code](https://claude.com/claude-code) skills
 | [`case-coach`](skills/case-coach/SKILL.md) | Runs a management-consulting case interview as a Socratic coach: you do the thinking, it asks the questions and teaches only in the debrief. Candidate-led or interviewer-led, three tones. | Nothing. |
 | [`finding-credible-sources`](skills/finding-credible-sources/SKILL.md) | Builds a tiered, verified reading list (peer-reviewed down to news) with checked DOIs and verbatim quotes, using the OpenAlex API. | Python 3 and network access. For PDF text: `swift` (macOS Xcode Command Line Tools) or `pdftotext` (poppler). Optional `OPENALEX_API_KEY`. |
 
+## Coming soon
+
+Five more skills are in regular use and being prepared for release. No dates yet: each goes through the same review as the three above before it lands here.
+
+| Skill | What it does |
+|---|---|
+| `delegating-to-subagents` | Hands work to subagents and checks what comes back: review lanes with separate jobs and evidence, a ledger that gives every finding a recorded fate, and a gate that fails while any finding lacks one. |
+| `authoring-skills` | Decides whether a new skill is worth writing, and checks one before it ships (strict-YAML frontmatter, a scan for personal references). |
+| `condensing-docs` | Trims a long document without losing a fact, with a script that compares the short version against the original and lists what went missing. |
+| `building-r-reports` | Turns an R analysis into a PDF report, with charts, tables and text built in R. |
+| `presenting-slides-and-scripts` | Builds slides plus a spoken script, or a script for slides that already exist. |
+
 ## Install
 
 ```bash
