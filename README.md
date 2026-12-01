@@ -14,7 +14,7 @@ Five more skills are in regular use and being prepared for release. No dates yet
 
 | Skill | What it does |
 |---|---|
-| `delegating-to-subagents` | Hands work to subagents and checks what comes back: review lanes with separate jobs and evidence, a ledger that gives every finding a recorded fate, and a gate that fails while any finding lacks one. |
+| `delegating-to-subagents` | Hands work to subagents and checks what comes back: review lanes with separate jobs and evidence, a ledger that gives every finding a recorded fate, and a gate that fails while any finding lacks one. Ships as a bundle: the skill, 7 reference pages, 12 scripts with tests, and 4 reviewer agents. |
 | `authoring-skills` | Decides whether a new skill is worth writing, and checks one before it ships (strict-YAML frontmatter, a scan for personal references). |
 | `condensing-docs` | Trims a long document without losing a fact, with a script that compares the short version against the original and lists what went missing. |
 | `building-r-reports` | Turns an R analysis into a PDF report, with charts, tables and text built in R. |
